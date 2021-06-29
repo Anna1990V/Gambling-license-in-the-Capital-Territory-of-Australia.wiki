@@ -1,4 +1,4 @@
-# Gambling license o in the Capital Territory of Australia
+# Gambling license in the Capital Territory of Australia
 
 Welcome to the Gambling license in the Capital Territory of Australia wiki!
 The authorities of the Capital Territory of Australia regulate the online gambling business very strictly and are distinguished from the regulation in the Northern Territory in Australia.
